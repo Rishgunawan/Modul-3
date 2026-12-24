@@ -252,3 +252,4 @@ with tab_rb:
 
 st.divider()
 st.caption("Praktikum Modul 3 Logika Fuzzy — Lalu Muh Harista Gunawan (240306053), S1 Teknologi Informasi, UIN Mataram.")
+
