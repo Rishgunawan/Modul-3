@@ -1,0 +1,21 @@
+id,skenario,jam_kerja,waktu_istirahat,jarak_tempuh,target_pakar
+1,Perjalanan pendek santai,2,8,50,12
+2,Kerja ringan istirahat cukup,3,6,120,20
+3,Ringan istirahat standar,4,5,150,25
+4,Sedang jarak dekat,6,5,250,45
+5,Kondisi tengah,8,5,500,50
+6,Jam sedang istirahat panjang,8,9,100,25
+7,Jam sedang istirahat minim,8,1,500,72
+8,Jam sedang jarak jauh,8,5,900,65
+9,Jam singkat jarak sangat jauh,3,4,950,45
+10,Jam lama jarak dekat,12,5,80,50
+11,Jam lama tapi istirahat panjang,14,10,100,40
+12,Berat,14,2,850,85
+13,Jam lama istirahat minim,14,1,100,78
+14,Ekstrem,24,1,1000,97
+15,Jam lama jarak jauh,16,5,900,82
+16,Jam singkat istirahat minim,2,0.5,80,40
+17,Batas bawah semesta,0,0,0,35
+18,Batas atas semesta,24,12,1000,60
+19,Jam sedang istirahat panjang jarak jauh,10,10,900,55
+20,Jam lama istirahat panjang jarak sedang,18,9,500,55
